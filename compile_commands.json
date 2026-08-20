@@ -1,0 +1,15 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-std=c++20",
+      "-o",
+      "pool",
+      "pool.cpp"
+    ],
+    "directory": "/home/nihil/wkdir/learning/cpplearning/cpp_thread_pool",
+    "file": "/home/nihil/wkdir/learning/cpplearning/cpp_thread_pool/pool.cpp",
+    "output": "/home/nihil/wkdir/learning/cpplearning/cpp_thread_pool/pool"
+  }
+]
